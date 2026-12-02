@@ -1,6 +1,8 @@
 # Event & Ticket Booking Platform 
 Backend API for managing community events, booking tickets with seat inventory, and role-based event organization.
 
+# [live deployment URL](https://event-ticket-booking-platform-two.vercel.app/)
+
 # Tech Stack
 - Node.js 22 + TypeScript (strict mode)
 - Express 5

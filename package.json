@@ -4,22 +4,22 @@
   "description": "",
   "main": "dist/server.js",
   "scripts": {
+    "start": "node dist/server.js",
     "dev": "tsx watch src/server.ts",
-    "start": "tsx src/server.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "audit": "^0.0.6",
     "bcrypt": "^6.0.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "fix": "^0.0.3",
     "jsonwebtoken": "^9.0.3",
-    "npm": "^9.6.2",
     "pg": "^8.23.1",
+    "tsup": "^9.0.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -30,6 +30,7 @@
     "@types/pg": "^8.23.1",
     "nodemon": "^3.1.11",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "vercel": "^68.2.0"
   }
 }
