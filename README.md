@@ -39,6 +39,7 @@ Backend API for managing community events, booking tickets with seat inventory, 
 Base URL: `/api/v1`
 
 | Method | Endpoint | Access |
+|---|---|---|
 | POST | `/auth/signup` | Public |
 | POST | `/auth/login` | Public |
 | POST | `/events` | Organizer |
