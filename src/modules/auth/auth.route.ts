@@ -6,9 +6,9 @@ import { authValidation } from "./auth.validation";
 const router = Router();
 
 // POST /api/v1/auth/signup
-router.post("/signup", validateRequest(authValidation.signup), authController.signupUser);
+router.post("/signup", validateRequest(authValidation.signupSchema), authController.signupUser);
 
 // POST /api/v1/auth/login
-router.post("/login", validateRequest(authValidation.login), authController.loginUser);
+router.post("/login", validateRequest(authValidation.loginSchema), authController.loginUser);
 
 export const authRoute = router;

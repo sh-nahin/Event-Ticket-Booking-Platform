@@ -11,8 +11,6 @@ const auth = (...roles: TUserRole[]) => {
             if (!authHeader) {
                 throw new AppError(401, "You are not authorized");
             }
-
-            // supports both "Bearer <token>" and "<token>"
             const token = authHeader.replace(/^Bearer\s+/i, "").trim();
             if (!token) {
                 throw new AppError(401, "You are not authorized");
@@ -21,7 +19,8 @@ const auth = (...roles: TUserRole[]) => {
             let decoded: JwtPayload;
             try {
                 decoded = jwt.verify(token, config.jwt_secret) as JwtPayload;
-            } catch (error) {
+            } 
+            catch (error) {
                 throw new AppError(401, "Invalid or expired token");
             }
 
