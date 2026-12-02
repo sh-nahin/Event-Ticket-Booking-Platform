@@ -7,7 +7,7 @@ const createEventIntoDB = async (payload: IEvent, organizerId: number) => {
         `INSERT INTO events (title, description, category, date, location, total_seats, available_seats, price, organizer_id)
          VALUES ($1, $2, $3, $4, $5, $6, $6, $7, $8)
          RETURNING *`,
-        [title, description, category, date, location, total_seats, price, organizerId]
+        [title, description, category, date, location, total_seats, total_seats, price, organizerId]
     );
     return result.rows[0];
 };
