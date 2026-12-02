@@ -2,3 +2,5 @@ node_modules
 dist
 .env
 .vercel
+tsup.config.ts
+vercel.json

@@ -1,7 +1,7 @@
 # Event & Ticket Booking Platform 
 Backend API for managing community events, booking tickets with seat inventory, and role-based event organization.
 
-# [live deployment URL](https://event-ticket-booking-platform-two.vercel.app/)
+# [live deployment URL](https://event-ticket-booking-platform-two.vercel.app/) 
 
 # Tech Stack
 - Node.js 22 + TypeScript (strict mode)
@@ -10,9 +10,8 @@ Backend API for managing community events, booking tickets with seat inventory, 
 - bcrypt, jsonwebtoken, zod
 
 # Folder Structure
+event-ticket-booking-platform/
 ├── README.md
-├── package.json
-├── tsconfig.json
 └── src/
     ├── app.ts
     ├── server.ts
@@ -21,12 +20,35 @@ Backend API for managing community events, booking tickets with seat inventory, 
     │   └── env.ts
     ├── middleware/
     │   ├── auth.middleware.ts
-    │   └── error.middleware.ts
+    │   ├── error.middleware.ts
+    │   ├── role.middleware.ts
+    │   └── validate.middleware.ts
+    ├── types/
+    │   └── 
     ├── utils/
+    │   └── 
     └── modules/
         ├── auth/
+        │   ├── auth.route.ts
+        │   ├── auth.controller.ts
+        │   ├── auth.service.ts
+        │   ├── auth.repository.ts
+        │   └── auth.validation.ts
         ├── event/
+        │   ├── event.route.ts
+        │   ├── event.controller.ts
+        │   ├── event.service.ts
+        │   ├── event.repository.ts
+        │   └── event.validation.ts
         └── booking/
+            ├── booking.route.ts
+            ├── booking.controller.ts
+            ├── booking.service.ts
+            ├── booking.repository.ts
+            └── booking.validation.ts
+
+# Architecture
+`Route → Controller → Service → Repository`
 
 # Setup
 1. Install packages
