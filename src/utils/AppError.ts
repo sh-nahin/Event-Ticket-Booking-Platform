@@ -1,15 +1,17 @@
-import type { FieldError } from '../types';
+type TErrorDetails = {
+    field: string;
+    message: string;
+};
 
-export class AppError extends Error {
-  statusCode: number;
-  errors?: FieldError[];
+class AppError extends Error {
+    public statusCode: number;
+    public errors?: TErrorDetails[];
 
-  constructor(statusCode: number, message: string, errors?: FieldError[]) {
-    super(message);
-    this.name = 'AppError';
-    this.statusCode = statusCode;
-    if (errors !== undefined) {
-      this.errors = errors;
+    constructor(statusCode: number, message: string, errors?: TErrorDetails[]) {
+        super(message);
+        this.statusCode = statusCode;
+        this.errors = errors;
     }
-  }
 }
+
+export default AppError;
